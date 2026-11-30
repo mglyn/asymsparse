@@ -1,0 +1,39 @@
+{
+  "model": "minimax_h3",
+  "preset": "turbo",
+  "dense_steps": 10,
+  "budget": 0.15,
+  "prefix": 512,
+  "grouping_algorithm": "v5",
+  "compensation_algorithm": "shared",
+  "tail_compensation": true,
+  "cluster_k": true,
+  "mask_k_layout": "clustered",
+  "guidance_score_dtype": "bfloat16",
+  "guidance_head_batch": 4,
+  "mask_refresh_every": 0,
+  "q_regroup_every": 0,
+  "mask_refresh_steps": [10, 11, 12],
+  "q_regroup_steps": [10, 11, 12],
+  "compensation_steps": [
+    10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+    20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+    30, 31, 32, 33, 34, 35, 36, 37, 38, 39,
+    40, 41, 42, 43, 44, 45, 46, 47, 48
+  ],
+  "budget_schedule": [],
+  "extra_memory_budget_mb": 4096,
+  "compensation_workspace_mb": 128,
+  "compensation_head_batch": 2,
+  "compensation_moments_backend": "tensor",
+  "route_state": "gpu_bitmask",
+  "capacity_algorithm": "cluster_q_v1",
+  "update_mode": "before_sparse",
+  "r_score": "q_centroid_logit_k1",
+  "guidance_backend": "coroute_v3",
+  "capacity_layout": {
+    "grid": [37, 24, 42],
+    "protected_prefix": 512,
+    "video_start": 441
+  }
+}

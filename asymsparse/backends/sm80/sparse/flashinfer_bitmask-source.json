@@ -1,0 +1,9 @@
+{
+  "source": "flashinfer/data/include/flashinfer/attention/prefill.cuh",
+  "gpu": "A100 80GB SM80",
+  "adaptation": "single-prefill device math adapted for bounded K1 bitmask decoding and fused Q/O mapping",
+  "source_license": "Apache-2.0",
+  "expected_prefill_sha256": "f93cbea96e3a723254c15f5a52d6dd4c13e3892e88eb9b9fed1c0c0048c7d710",
+  "calculation": "Q128 K64 D128 BF16; FlashInfer math with K1 routing; load unroll 2",
+  "flashinfer_version": "0.6.18"
+}

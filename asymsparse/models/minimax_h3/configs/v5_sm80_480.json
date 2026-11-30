@@ -1,0 +1,81 @@
+{
+  "dense_steps": 10,
+  "q_rounds": 0,
+  "budget": 0.15,
+  "initial_layout": "patchify",
+  "statistics": "centroid",
+  "route_state": "gpu_bitmask",
+  "update_schedule": "10 dense forwards; refresh v5 Q/K groups and K1 masks at zero-based steps10\u201312; shared compensation at steps10\u201319; reuse thereafter.",
+  "r_score": "q_centroid_logit_k1",
+  "r_allocator": "uniform_stream_radix",
+  "update_mode": "before_sparse",
+  "capacity_initial_layout": "global_cluster",
+  "capacity_group_size": 128,
+  "capacity_layout": {
+    "grid": [
+      37,
+      15,
+      27
+    ],
+    "brick": [
+      2,
+      8,
+      8
+    ],
+    "protected_prefix": 512,
+    "video_start": 441
+  },
+  "bitmask_cta_decode": true,
+  "bitmask_cta_mode": "stream",
+  "version": "v5",
+  "guidance_backend": "coroute_v3",
+  "capacity_algorithm": "cluster_q_v1",
+  "cluster_q_refinement_rounds": 0,
+  "guidance_head_batch": 4,
+  "validate_guidance": false,
+  "prime_before_request": true,
+  "prime_shape": [
+    15426,
+    56,
+    128
+  ],
+  "guidance_score_dtype": "bfloat16",
+  "guidance_score": "dot(mean_Q128,K1)",
+  "video_shape": [
+    480,
+    864
+  ],
+  "mask_refresh_every": 0,
+  "mask_refresh_steps": [
+    10,
+    11,
+    12
+  ],
+  "q_regroup_every": 0,
+  "q_regroup_steps": [
+    10,
+    11,
+    12
+  ],
+  "budget_schedule": [],
+  "tail_compensation": true,
+  "cluster_k": true,
+  "mask_k_layout": "clustered",
+  "extra_memory_budget_mb": 4096,
+  "revision": "v5",
+  "compensation_algorithm": "shared",
+  "grouping_algorithm": "v5",
+  "compensation_steps": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "weight_residency": "full"
+}

@@ -1,0 +1,5 @@
+{
+  "h3": {"shape": [37737, 56, 128], "prefix": 512, "video": "768x1344, 124 frames", "video_start": 441, "patch_grid": [37, 24, 42]},
+  "wan": {"shape": [75600, 40, 128], "prefix": 512, "video": "720x1280, 81 frames", "video_start": 0, "patch_grid": [21, 60, 60]},
+  "ltx": {"shape": [93840, 32, 128], "prefix": 0, "video": "1088x1920, 361 frames (1080p recipe)", "video_start": 0, "patch_grid": [46, 34, 60]}
+}

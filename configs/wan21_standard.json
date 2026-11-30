@@ -1,0 +1,33 @@
+{
+  "model": "wan21",
+  "preset": "standard",
+  "dense_steps": 10,
+  "budget": 0.15,
+  "prefix": 512,
+  "grouping_algorithm": "v5",
+  "compensation_algorithm": "shared",
+  "tail_compensation": true,
+  "cluster_k": true,
+  "mask_k_layout": "clustered",
+  "guidance_score_dtype": "bfloat16",
+  "guidance_head_batch": 4,
+  "mask_refresh_every": 1,
+  "q_regroup_every": 1,
+  "mask_refresh_steps": [],
+  "q_regroup_steps": [],
+  "budget_schedule": [],
+  "extra_memory_budget_mb": 4096,
+  "compensation_workspace_mb": 128,
+  "compensation_head_batch": 2,
+  "compensation_moments_backend": "tensor",
+  "route_state": "gpu_bitmask",
+  "capacity_algorithm": "cluster_q_v1",
+  "update_mode": "before_sparse",
+  "r_score": "q_centroid_logit_k1",
+  "guidance_backend": "coroute_v3",
+  "capacity_layout": {
+    "grid": [21, 60, 60],
+    "protected_prefix": 512,
+    "video_start": 0
+  }
+}

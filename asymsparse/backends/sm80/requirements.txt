@@ -1,0 +1,2 @@
+# Must match sparse/flashinfer_bitmask-source.json; fail closed on header changes.
+flashinfer-python==0.6.18

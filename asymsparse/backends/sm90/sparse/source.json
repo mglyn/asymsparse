@@ -1,0 +1,7 @@
+{
+  "flashinfer": "0.6.18",
+  "sparse_mainloop_sha256": "f8221219d00124385d13fec69283e6c8cbcc3942c5724e5f95f793b5fe383471",
+  "license": "Apache-2.0; original header attribution preserved by generator",
+  "math": "installed FlashInfer MMA/softmax unchanged; epilogue writes original Q order directly, LSE remains packed",
+  "epilogue_sha256": "196a68505ad49389c139a768f3eb551addb1d9414b67d80c8a0e38b62c0c3c3f"
+}

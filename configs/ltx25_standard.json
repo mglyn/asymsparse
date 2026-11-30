@@ -1,0 +1,17 @@
+{
+  "model": "ltx25",
+  "preset": "standard",
+  "keep": 0.15,
+  "prefix": 0,
+  "grouping_algorithm": "v5",
+  "compensation_algorithm": "shared",
+  "tail_compensation": true,
+  "cluster_k": true,
+  "mask_k_layout": "clustered",
+  "guidance_score_dtype": "bfloat16",
+  "guidance_head_batch": 4,
+  "extra_memory_budget_mb": 4096,
+  "compensation_workspace_mb": 1024,
+  "compensation_head_batch": 2,
+  "compensation_moments_backend": "tensor"
+}

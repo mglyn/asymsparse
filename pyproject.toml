@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asymsparse"
+version = "0.1.0"
+description = "AsymSparse: Accelerating Video Generation with Asymmetric Attention Routing and Shared Compensation"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Guanlin Mu" },
+  { name = "Jianhan Wu" },
+  { name = "Xiaoyang Qu" },
+  { name = "Jianzong Wang" },
+  { name = "Shuhan Qi" },
+  { name = "Fuyin Wang" },
+  { name = "Lingwei Kong" },
+  { name = "Jun Yu" },
+  { name = "Jing Xiao" },
+]
+keywords = ["sparse-attention", "video-diffusion", "cuda", "triton", "flashinfer"]
+dependencies = [
+  "numpy>=1.26",
+  "torch>=2.5",
+  "triton>=3.1",
+  "flashinfer-python==0.6.18",
+]
+
+[project.optional-dependencies]
+sm90 = ["tilelang>=0.1.12"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/mglyn/asymsparse"
+Repository = "https://github.com/mglyn/asymsparse"
+
+[tool.setuptools.packages.find]
+include = ["asymsparse*"]
+
+[tool.setuptools.package-data]
+asymsparse = [
+  "**/*.cu",
+  "**/*.cuh",
+  "**/*.json",
+  "**/*.md",
+  "**/THIRD_PARTY_LICENSE",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
